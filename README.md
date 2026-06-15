@@ -46,7 +46,7 @@ This **Quiz App** is built with **Next.js** and **Tailwind CSS**, providing a dy
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/danielTan8/Quiz-App-in-NextJS.git
+git clone https://github.com/ifox-byte/Quiz-App-in-NextJS.git
 ```
 
 ### 2. Navigate to the Project Folder
